@@ -1,3 +1,8 @@
+![License](https://img.shields.io/badge/license-MIT-blue.svg)
+![Python](https://img.shields.io/badge/bash-shell-green.svg)
+![Docker](https://img.shields.io/badge/docker-ready-blue.svg)
+
+
 # End-to-End Genomic Variant Calling Workflow
 
 A reproducible bioinformatics workflow for processing public sequencing data, aligning reads to a human reference genome, calling genomic variants, filtering candidate variants, and generating reproducible analysis outputs.
@@ -22,26 +27,17 @@ The completed analysis uses public sequencing accession **ERR14666789** with the
 
 ## Workflow
 
-```text
-Public SRA accession
-        ↓
-      FASTQ
-        ↓
-     FastQC
-        ↓
-GRCh37 reference preparation
-        ↓
-    BWA alignment
-        ↓
-Sorted + indexed BAM
-        ↓
-Alignment statistics
-        ↓
-bcftools variant calling
-        ↓
-Variant filtering
-        ↓
-Final variant statistics
+```mermaid
+flowchart TD
+    A[Public SRA accession] --> B[FASTQ]
+    B --> C[FastQC]
+    C --> D[GRCh37 reference preparation]
+    D --> E[BWA alignment]
+    E --> F[Sorted + indexed BAM]
+    F --> G[Alignment statistics]
+    G --> H[bcftools variant calling]
+    H --> I[Variant filtering]
+    I --> J[Final variant statistics]
 ```
 
 ## Quality control
