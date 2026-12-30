@@ -162,7 +162,7 @@ included in the Docker image.
 - reproducible bioinformatics workflows
 - scientific interpretation of computational outputs
 
-## Limitations
+## Limitations-
 
 This project demonstrates a reproducible genomic variant-calling workflow and is **not intended as a clinical diagnostic pipeline**.
 
