@@ -132,6 +132,24 @@ The public workflow follows the same single-end processing strategy used for the
 
 Selected quality-control outputs, alignment statistics, variant statistics, logs, and metadata from the completed real-data run are preserved under `results/`.
 
+
+### Run with Docker (alternative to Conda)
+
+For a fully isolated environment without installing Conda locally:
+
+docker build -t variant-calling .
+docker run -it variant-calling
+
+This builds the exact Conda environment from `environment.yml` inside the
+container and copies in the pipeline scripts, config, and data folders.
+Once inside the running container, use the same command as above:
+
+./scripts/run_pipeline.sh config/local.env
+
+Note: you still need to place the GRCh37 reference FASTA and your local
+`config/local.env` before building, since large reference files are not
+included in the Docker image.
+
 ## What this project demonstrates
 
 - analysis of public sequencing data
