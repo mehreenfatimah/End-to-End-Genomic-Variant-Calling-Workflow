@@ -1,0 +1,7 @@
+# Exclude generated reports and data from language statistics
+results/**    linguist-vendored
+docs/**       linguist-documentation
+*.html        linguist-vendored
+
+# Make sure the real work is counted
+scripts/**    linguist-detectable
