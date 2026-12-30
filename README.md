@@ -170,7 +170,7 @@ The detected variants have not been interpreted as pathogenic or clinically mean
 
 A future extension may add functional variant annotation and downstream machine-learning analysis using real biological annotations.
 
-### Analysis Considerations
+### Analysis Considerations-
 
 The dataset contains 31-bp single-end reads, which can make unique alignment challenging in repetitive genomic regions.
 
