@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this workflow, please cite it as below."
+title: "End-to-End Genomic Variant Calling Workflow"
+authors:
+  - family-names: "Fatima"
+    given-names: "Mehreen"
+date-released: 2026-12-30
+url: "https://github.com/mehreenfatimah/End-to-End-Genomic-Variant-Calling-Workflow"
+license: MIT
+keywords:
+  - bioinformatics
+  - genomics
+  - variant-calling
+  - bwa
+  - samtools
+  - bcftools
